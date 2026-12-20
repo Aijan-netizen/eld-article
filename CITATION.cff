@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "ELD Compliance and Data Quality in U.S. Trucking: Challenges and Improvement Strategies (analysis code)"
+authors:
+  - family-names: Tilekova
+    given-names: Aizhan
+    affiliation: "Ala-Too International University, Bishkek, Kyrgyzstan"
+license: MIT
